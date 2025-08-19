@@ -1,0 +1,25 @@
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.form-col-40 {
+  flex: 1 1 40%;
+}
+
+.form-col-48 {
+  flex: 1 1 48%;
+}
+
+.permissions-label {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.button-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1.5rem;
+}

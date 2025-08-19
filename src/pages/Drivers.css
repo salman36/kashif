@@ -1,0 +1,61 @@
+.drivers-container {
+  padding: 1rem;
+}
+
+.drivers-header {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+  .drivers-header {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.table-responsive {
+  overflow-x: auto;
+}
+
+.searchbar-wrapper {
+  margin: 1rem 0;
+}
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.form-col-48 {
+  flex: 1 1 48%;
+}
+
+
+
+.permissions-label {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.button-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1.5rem;
+}
+
+@media (max-width: 600px) {
+  .modal-form {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .modal-form input,
+  .modal-form select {
+    width: 100% !important;
+  }
+}
